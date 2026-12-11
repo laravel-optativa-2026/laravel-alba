@@ -1,6 +1,7 @@
 <?php
 use Illuminate\Support\Facades\Route;
 use App\Models\Note;
+use App\Models\Employee;
 
 Route::view('/', 'landing.index')->name('index');
 Route::view('/about', 'landing.about')->name('about');
@@ -26,3 +27,23 @@ Route::get('/eliminar-nota', function () {
     }
     return 'No hay notas para eliminar';
 });
+
+// --- Ruta de prueba de la Actividad 4.2 ---
+
+Route::get('/crear-empleado', function () {
+    // Como emp_id no es autoincremental, si ya existe el 1 no se puede repetir
+    if (Employee::find(1)) {
+        return 'El empleado 1 ya existe';
+    }
+
+    Employee::create([
+        'emp_id' => 1,
+        'emp_firstname' => 'Laura',
+        'emp_lastname' => 'Martínez Pérez',
+        'emp_birth_date' => '1995-04-12',
+        'emp_hire_date' => '2024-09-01',
+        'salary' => 1850.50,
+    ]);
+
+    return 'Empleado creado';
+})->name('crear-empleado');
