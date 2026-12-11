@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | **Fecha de inicio** | 11/12/2026 |
-| **Fecha de fin** | dd/mm/aaaa |
-| **Tiempo dedicado** | X horas |
+| **Fecha de fin** | 11/12/2026 |
+| **Tiempo dedicado** | 2 horas |
 | **Rama de Git** | `tema04` |
 
 ---
@@ -70,7 +70,7 @@ public function down(): void
 }
 ```
 
-Se usa `Schema::table` porque la tabla ya existe y solo se modifica. `float` permite guardar decimales y `after()` coloca la columna detrás de `emp_hire_date`.
+Se usa `Schema::table` porque la tabla ya existe y solo se modifica. `float` permite guardar decimales y `after()` coloca la columna detrás de `emp_hire_date`. En MySQL la columna aparece como `double`, que es el tipo que usa Laravel para `float`.
 
 ### 2.3 Ejecutar las migraciones
 
@@ -81,7 +81,7 @@ docker compose exec php sh -c "cd laravel && php artisan migrate:status"
 
 `migrate:status` muestra las migraciones y si se han ejecutado (`Ran`).
 
-![Estado de las migraciones](img/tema04/actividad-migrate-status.png)
+![Estado de las migraciones](img/tema04/actividad-migrate.status.PNG)
 
 Comprobación de que la tabla tiene todos los campos, con `salary` detrás de `emp_hire_date`:
 
@@ -90,7 +90,7 @@ USE laravel;
 DESCRIBE employees;
 ```
 
-![Estructura de la tabla employees](img/tema04/actividad-describe.png)
+![Estructura de la tabla employees](img/tema04/actividad-describe.PNG)
 
 ### 2.4 Modelo `Employee`
 
@@ -151,7 +151,7 @@ Route::get('/crear-empleado', function () {
 
 Como `emp_id` no es autoincremental, el id se pone a mano. La comprobación con `find(1)` evita el error de clave duplicada si se recarga la página.
 
-![Ruta crear-empleado](img/tema04/actividad-empleado-creado.png)
+![Ruta crear-empleado](img/tema04/actividad-empleado-creado.PNG)
 
 ---
 
@@ -190,7 +190,7 @@ Registro de prueba guardado en la tabla `employees`:
 SELECT * FROM employees;
 ```
 
-![Registro en la tabla employees](img/tema04/actividad-registro.png)
+![Registro en la tabla employees](img/tema04/actividad-registro.PNG)
 
 ---
 

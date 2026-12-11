@@ -38,6 +38,7 @@ Este repositorio contiene la aplicación Laravel que estoy desarrollando siguien
 | 02 | [Vistas con Blade](docs/tema02-Blade.md) | 🚧 |
 | 03 | [Blade: layouts, parciales y componentes](docs/tema03-Blade-componentes.md) | 🚧 |
 | 04 | [Migraciones y modelos](docs/tema04-migraciones-modelos.md) | 🚧 |
+| 4.2 | [Actividad: migraciones y modelo `Employee`](docs/actividad04-2-employees.md) | 🚧 |
 
 > Estados: ⏳ pendiente · 🚧 en curso · ✅ terminado · 🔁 corregido tras revisión
 

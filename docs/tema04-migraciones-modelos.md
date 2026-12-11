@@ -216,14 +216,17 @@ FLUSH PRIVILEGES;
 
 ## 5. ✅ Resultado final
 
-Tablas creadas en la base de datos `laravel`:
-![Tablas de la base de datos](img/tema04/tablas.png)
+Migraciones ejecutadas (`php artisan migrate:status`): las de `notes` salen con `Ran`.
+![Estado de las migraciones](img/tema04/actividad-migrate.status.PNG)
 
-Ruta `/crear-nota`:
-![Nota creada](img/tema04/crear-nota.png)
+Ruta `/crear-nota`: se guarda una nota en la tabla `notes`.
+![Nota creada](img/tema04/notacreada.PNG)
 
-Tabla `notes` con la nota guardada:
-![Registro en la tabla notes](img/tema04/notes.png)
+Ruta `/eliminar-nota`: se borra la primera nota de la tabla.
+![Nota eliminada](img/tema04/eliminar.PNG)
+
+La web del tema anterior sigue funcionando ahora que Laravel usa MySQL.
+![Página de servicios](<img/tema04/servicios ej4.PNG>)
 
 ---
 
