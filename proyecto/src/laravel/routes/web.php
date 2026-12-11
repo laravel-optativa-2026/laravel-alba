@@ -3,6 +3,7 @@ use Illuminate\Support\Facades\Route;
 use App\Models\Note;
 use App\Models\Employee;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\studentsController;
 
 Route::view('/', 'landing.index')->name('index');
 Route::view('/about', 'landing.about')->name('about');
@@ -55,4 +56,15 @@ Route::get('/crear-empleado', function () {
 
 Route::get('/users', [UserController::class, 'index'])->name('user.index');
 Route::get('/users/create', [UserController::class, 'create'])->name('user.create');
-Route::get('/users/filter', [UserController::class, 'filter'])->name('user.filter');
+Route::get('/users/filter', [UserController::class, 'filter'])->
+name('user.filter');
+
+
+route::prefix('students')->group(function () {
+    Route::get('/students/by-id', [studentsController::class, 'getStudentById'])->name('students.by-id');
+    Route::get('/students/by-lastname', [studentsController::class, 'getStudentsByLastname'])->name('students.by-lastname');
+    Route::get('/students/filter-letter', [studentsController::class, 'filterStudentsByLetters'])->name('students.filter-letter');
+    Route::get('/students/filter-lastname', [studentsController::class, 'filterStudentsByLastname'])->name('students.filter-lastname');
+    // TODO
+});
+
