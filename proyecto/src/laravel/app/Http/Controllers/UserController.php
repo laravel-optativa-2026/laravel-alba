@@ -74,3 +74,46 @@ class UserController extends Controller
         return view('users.index', compact('usuarios'));
     }
 }
+class studentsController extends Controller
+{
+    public function index()
+    {
+        $students = Student::all();
+        return view('students.index', compact('students'));
+    }
+    public function getStudentById(Request $request)
+    {
+        $studentId = $request->input('stu_id');
+        $student = Student::find($studentId);
+
+        if ($student) {
+            return view('students.show', compact('student'));
+        } else {
+            return redirect()->route('students.index')->with('error', 'Estudiante no encontrado.');
+        }
+    }
+    public function getStudentsByLastname(Request $request)
+    {
+        $lastname = $request->input('stu_lastname');
+        $students = Student::where('stu_lastname', 'like', '%' . $lastname . '%')->get();
+
+        return view('students.index', compact('students'));
+    }
+    public function startsWith(Request $request)
+    {
+        $letter = $request->input('letter');
+        $students = Student::where('stu_firstname', 'like', '%M%')->get();
+        orderBy('stu_firstname', 'asc')->get();
+
+        return view('students.index', compact('students'));
+    }
+    public function inLastNames(Request $request)
+    {
+        $letter = $request->input('letter');
+        $students = Student::where('stu_lastname', 'like', '%Gil%' || '%Molina%' || '%Ortega%' )->get();
+        orderBy('stu_lastname', 'asc')->get();
+        $students = Student::whereIn('stu_lastname', ['Gil', 'Molina', 'Ortega'])->get();
+
+        return view('students.index', compact('students'));
+    }
+}
