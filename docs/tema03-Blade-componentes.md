@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Fecha de inicio** | dd/mm/aaaa |
+| **Fecha de inicio** | 27/11/2026 |
 | **Fecha de fin** | 10/12/2026 |
-| **Tiempo dedicado** | X horas |
+| **Tiempo dedicado** | 10 horas |
 | **Rama de Git** | `tema03` |
 
 ---
@@ -214,19 +214,9 @@ docker compose exec -w /var/www/html/laravel php php artisan view:clear
 
 ## 5. ✅ Resultado final
 
-Todas las páginas heredan el mismo layout: menú horizontal arriba, título propio y pie de página.
+En `/services` aparece el menú horizontal, el título "Servicios" y tres tarjetas en fila con borde, título, imagen y descripción.
 
-Vista *index.blade.php* (`/`)
-![Página de inicio](img/TEMA03/BIENVENIDO.PNG)
-
-Vista *about.blade.php* (`/about`)
-![Página sobre nosotros](img/TEMA03/ABOUT.PNG)
-
-Vista *services.blade.php* (`/services`): tres componentes `<x-card>` en fila, con borde, título, imagen y descripción.
-![Página de servicios con las tres tarjetas](img/TEMA03/SERVICIOS.PNG)
-
-Vista *contact.blade.php* (`/contact`)
-![Página de contacto](img/TEMA03/CONTACTO.PNG)
+![Página de servicios con las tres tarjetas](img/tema03/servicios.png)
 
 ---
 
