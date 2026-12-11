@@ -2,6 +2,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Models\Note;
 use App\Models\Employee;
+use App\Http\Controllers\UserController;
 
 Route::view('/', 'landing.index')->name('index');
 Route::view('/about', 'landing.about')->name('about');
@@ -47,3 +48,11 @@ Route::get('/crear-empleado', function () {
 
     return 'Empleado creado';
 })->name('crear-empleado');
+
+// --- Tema 05: primer circuito MVC (usuarios) ---
+// En el curso van en "/", pero ahí está la página de inicio de la landing,
+// así que se agrupan bajo /users para no pisarla.
+
+Route::get('/users', [UserController::class, 'index'])->name('user.index');
+Route::get('/users/create', [UserController::class, 'create'])->name('user.create');
+Route::get('/users/filter', [UserController::class, 'filter'])->name('user.filter');
