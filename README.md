@@ -12,7 +12,7 @@ Este repositorio contiene la aplicación Laravel que estoy desarrollando siguien
 ## 📂 Estructura del repositorio
 
 ```
-├── README.md                  ← Esta portada (índice de temas)
+├── README.md                  ← Esta portada (índice de tema)
 ├── proyecto/
 │   ├── docker-compose.yml     ← Contenedores: php, nginx y mysql
 │   ├── docker/                ← Configuración de nginx, PHP y MySQL
