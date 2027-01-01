@@ -41,7 +41,7 @@ Este repositorio contiene la aplicación Laravel que estoy desarrollando siguien
 | 4.2 | [Actividad: migraciones y modelo `Employee`](docs/actividad04-2-employees.md) | 🚧 |
 | 05 | [Controladores y primer circuito MVC](docs/tema05-controladores.md) | 🚧 |
 | 5.2 | [Relaciones uno a muchos: usuarios y recursos](docs/tema05-2-relaciones.md) | 🚧 |
-| 5.3 | [Actividad: controladores y rutas con `employees`](docs/actividad05-3-employees.md) | 🚧 |
+| 5.3 | [Actividad: controladores y rutas con `employees`](docs/tema05-actividad-employees.md) | 🚧 |
 
 > Estados: ⏳ pendiente · 🚧 en curso · ✅ terminado · 🔁 corregido tras revisión
 
