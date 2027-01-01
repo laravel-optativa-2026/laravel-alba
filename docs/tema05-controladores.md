@@ -197,10 +197,10 @@ Dos `where` encadenados equivalen a un `AND` en SQL. Con los datos de prueba sol
 ## 5. ✅ Resultado final
 
 Listado de todos los usuarios (`/users`):
-![Listado de usuarios](img/tema05/usuarios.png)
+![Listado de usuarios](img/tema05/usuarios.PNG)
 
 Usuarios filtrados (`/users/filter`):
-![Usuarios filtrados](img/tema05/filtro.png)
+![Usuarios filtrados](img/tema05/filtro.PNG)
 
 ---
 

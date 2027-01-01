@@ -27,4 +27,10 @@ class Employee extends Model
         'emp_hire_date',
         'salary',
     ];
+
+    // Convierte las fechas en objetos Carbon, para calcular la edad y darles formato
+    protected $casts = [
+        'emp_birth_date' => 'date',
+        'emp_hire_date' => 'date',
+    ];
 }
