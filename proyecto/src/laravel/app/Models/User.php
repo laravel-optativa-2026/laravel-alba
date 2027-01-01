@@ -49,4 +49,10 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    // Un usuario puede tener muchos recursos (tabla padre)
+    public function recursos()
+    {
+        return $this->hasMany(Recurso::class);
+    }
 }

@@ -39,6 +39,8 @@ Este repositorio contiene la aplicación Laravel que estoy desarrollando siguien
 | 03 | [Blade: layouts, parciales y componentes](docs/tema03-Blade-componentes.md) | 🚧 |
 | 04 | [Migraciones y modelos](docs/tema04-migraciones-modelos.md) | 🚧 |
 | 4.2 | [Actividad: migraciones y modelo `Employee`](docs/actividad04-2-employees.md) | 🚧 |
+| 05 | [Controladores y primer circuito MVC](docs/tema05-controladores.md) | 🚧 |
+| 5.2 | [Relaciones uno a muchos: usuarios y recursos](docs/tema05-2-relaciones.md) | 🚧 |
 
 > Estados: ⏳ pendiente · 🚧 en curso · ✅ terminado · 🔁 corregido tras revisión
 
